@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "label": "Details Verified",
+      "values": [
+        {
+          "label": "Verified",
+          "value": "true"
+        },
+        {
+          "label": "Not Verified",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_003wpeg",
+        "columns": null
+      },
+      "id": "Field_0oc4ll2",
+      "key": "detailsVerified"
+    }
+  ],
+  "type": "default",
+  "id": "Form_1g5x5sd",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

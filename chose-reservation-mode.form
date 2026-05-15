@@ -1,0 +1,34 @@
+{
+  "components": [
+    {
+      "label": "Reservation Channel",
+      "values": [
+        {
+          "label": "Online Portal",
+          "value": "online"
+        },
+        {
+          "label": "Walk In",
+          "value": "physical"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0obpl5s",
+        "columns": null
+      },
+      "id": "Field_0x0jpy4",
+      "key": "channel",
+      "properties": {}
+    }
+  ],
+  "type": "default",
+  "id": "Form_0nd5g3z",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

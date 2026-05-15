@@ -1,0 +1,53 @@
+{
+  "components": [
+    {
+      "label": "Guest ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_16l86ay",
+        "columns": null
+      },
+      "id": "Field_17dj8ct",
+      "key": "guestID"
+    },
+    {
+      "label": "CNIC / Passport",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0x9dg7z",
+        "columns": null
+      },
+      "id": "Field_11q4xft",
+      "key": "cnicPassport"
+    },
+    {
+      "label": "Details Verified?",
+      "values": [
+        {
+          "label": "Verified",
+          "value": "true"
+        },
+        {
+          "label": "Not Verified",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_1r02lkw",
+        "columns": null
+      },
+      "id": "Field_18c2d5b",
+      "key": "detailsVerified"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0ljqigw",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

@@ -1,0 +1,53 @@
+{
+  "components": [
+    {
+      "label": "Room Type",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0uujkwn",
+        "columns": null
+      },
+      "id": "Field_1g9fyty",
+      "key": "roomType"
+    },
+    {
+      "label": "Floor Preference",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1nmx8yc",
+        "columns": null
+      },
+      "id": "Field_0tkfg4d",
+      "key": "floorPreference"
+    },
+    {
+      "label": "Room Available?",
+      "values": [
+        {
+          "label": "Available",
+          "value": "true"
+        },
+        {
+          "label": "Not Available",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0sxo7i3",
+        "columns": null
+      },
+      "id": "Field_082gwzu",
+      "key": "roomAvailable"
+    }
+  ],
+  "type": "default",
+  "id": "Form_1axvazv",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

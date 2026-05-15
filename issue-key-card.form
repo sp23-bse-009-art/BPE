@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "label": "Key Card Number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_01tnqxf",
+        "columns": null
+      },
+      "id": "Field_0csidut",
+      "key": "keyCardNumber"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0tvu6ey",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

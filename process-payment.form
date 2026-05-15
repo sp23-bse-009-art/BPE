@@ -1,0 +1,47 @@
+{
+  "components": [
+    {
+      "label": "Payment Method",
+      "values": [
+        {
+          "label": "Cash",
+          "value": "cash"
+        },
+        {
+          "label": "Credit Card",
+          "value": "creditCard"
+        },
+        {
+          "label": "Bank Transfer",
+          "value": "bankTransfer"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_143768u",
+        "columns": null
+      },
+      "id": "Field_0bvuuj7",
+      "key": "paymentMethod"
+    },
+    {
+      "label": "Payment Amount",
+      "type": "number",
+      "layout": {
+        "row": "Row_0emxgrv",
+        "columns": null
+      },
+      "id": "Field_1b0cruc",
+      "key": "paymentAmount"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0fkpbu4",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

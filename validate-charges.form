@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "label": "Bill Accepted?",
+      "values": [
+        {
+          "label": "Accepted",
+          "value": "true"
+        },
+        {
+          "label": "Disputed",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_15ao19d",
+        "columns": null
+      },
+      "id": "Field_0yqbzhm",
+      "key": "billAccepted"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0jmq0zl",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

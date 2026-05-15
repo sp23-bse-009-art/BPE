@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "label": "Damage Found",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "true"
+        },
+        {
+          "label": "No",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0ygcyak",
+        "columns": null
+      },
+      "id": "Field_0u2pzr9",
+      "key": "damageFound"
+    }
+  ],
+  "type": "default",
+  "id": "Form_088zi5r",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

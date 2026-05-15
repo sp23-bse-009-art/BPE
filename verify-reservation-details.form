@@ -1,0 +1,53 @@
+{
+  "components": [
+    {
+      "label": "Reservation ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1x6xf4a",
+        "columns": null
+      },
+      "id": "Field_1g9zadt",
+      "key": "reservationID"
+    },
+    {
+      "label": "GuestName",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1efgs0r",
+        "columns": null
+      },
+      "id": "Field_0c0eedn",
+      "key": "guestName"
+    },
+    {
+      "label": "Check In Date",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1kg9ai9",
+        "columns": null
+      },
+      "id": "Field_1wg3s87",
+      "key": "checkInDate"
+    },
+    {
+      "label": "Check Out Date",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0b0hvqu",
+        "columns": null
+      },
+      "id": "Field_0jwvoct",
+      "key": "checkOutDate"
+    }
+  ],
+  "type": "default",
+  "id": "Form_17qml0i",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
