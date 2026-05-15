@@ -1,0 +1,379 @@
+{
+  "components": [
+    {
+      "label": "Bill Accepted?",
+      "values": [
+        {
+          "label": "Accepted",
+          "value": "true"
+        },
+        {
+          "label": "Disputed",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_15ao19d",
+        "columns": null
+      },
+      "id": "Field_0yqbzhm",
+      "key": "billAccepted"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0jmq0zl",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Damage Found",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "true"
+        },
+        {
+          "label": "No",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0ygcyak",
+        "columns": null
+      },
+      "id": "Field_0u2pzr9",
+      "key": "damageFound"
+    }
+  ],
+  "type": "default",
+  "id": "Form_088zi5r",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Payment Method",
+      "values": [
+        {
+          "label": "Cash",
+          "value": "cash"
+        },
+        {
+          "label": "Credit Card",
+          "value": "creditCard"
+        },
+        {
+          "label": "Bank Transfer",
+          "value": "bankTransfer"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_143768u",
+        "columns": null
+      },
+      "id": "Field_0bvuuj7",
+      "key": "paymentMethod"
+    },
+    {
+      "label": "Payment Amount",
+      "type": "number",
+      "layout": {
+        "row": "Row_0emxgrv",
+        "columns": null
+      },
+      "id": "Field_1b0cruc",
+      "key": "paymentAmount"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0fkpbu4",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Key Card Number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_01tnqxf",
+        "columns": null
+      },
+      "id": "Field_0csidut",
+      "key": "keyCardNumber"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0tvu6ey",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Room Type",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0uujkwn",
+        "columns": null
+      },
+      "id": "Field_1g9fyty",
+      "key": "roomType"
+    },
+    {
+      "label": "Floor Preference",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1nmx8yc",
+        "columns": null
+      },
+      "id": "Field_0tkfg4d",
+      "key": "floorPreference"
+    },
+    {
+      "label": "Room Available?",
+      "values": [
+        {
+          "label": "Available",
+          "value": "true"
+        },
+        {
+          "label": "Not Available",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0sxo7i3",
+        "columns": null
+      },
+      "id": "Field_082gwzu",
+      "key": "roomAvailable"
+    }
+  ],
+  "type": "default",
+  "id": "Form_1axvazv",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Guest ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_16l86ay",
+        "columns": null
+      },
+      "id": "Field_17dj8ct",
+      "key": "guestID"
+    },
+    {
+      "label": "CNIC / Passport",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0x9dg7z",
+        "columns": null
+      },
+      "id": "Field_11q4xft",
+      "key": "cnicPassport"
+    },
+    {
+      "label": "Details Verified?",
+      "values": [
+        {
+          "label": "Verified",
+          "value": "true"
+        },
+        {
+          "label": "Not Verified",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_1r02lkw",
+        "columns": null
+      },
+      "id": "Field_18c2d5b",
+      "key": "detailsVerified"
+    }
+  ],
+  "type": "default",
+  "id": "Form_0ljqigw",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Reservation ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1x6xf4a",
+        "columns": null
+      },
+      "id": "Field_1g9zadt",
+      "key": "reservationID"
+    },
+    {
+      "label": "GuestName",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1efgs0r",
+        "columns": null
+      },
+      "id": "Field_0c0eedn",
+      "key": "guestName"
+    },
+    {
+      "label": "Check In Date",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1kg9ai9",
+        "columns": null
+      },
+      "id": "Field_1wg3s87",
+      "key": "checkInDate"
+    },
+    {
+      "label": "Check Out Date",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0b0hvqu",
+        "columns": null
+      },
+      "id": "Field_0jwvoct",
+      "key": "checkOutDate"
+    }
+  ],
+  "type": "default",
+  "id": "Form_17qml0i",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Details Verified",
+      "values": [
+        {
+          "label": "Verified",
+          "value": "true"
+        },
+        {
+          "label": "Not Verified",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_003wpeg",
+        "columns": null
+      },
+      "id": "Field_0oc4ll2",
+      "key": "detailsVerified"
+    }
+  ],
+  "type": "default",
+  "id": "Form_1g5x5sd",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
+```
+{
+  "components": [
+    {
+      "label": "Reservation Channel",
+      "values": [
+        {
+          "label": "Online Portal",
+          "value": "online"
+        },
+        {
+          "label": "Walk In",
+          "value": "physical"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0obpl5s",
+        "columns": null
+      },
+      "id": "Field_0x0jpy4",
+      "key": "channel",
+      "properties": {}
+    }
+  ],
+  "type": "default",
+  "id": "Form_0nd5g3z",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.46.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
+```
